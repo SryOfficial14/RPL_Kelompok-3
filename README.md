@@ -64,3 +64,27 @@ Basis data dirancang menggunakan DBMS **MySQL / MariaDB** dengan *storage engine
 #### C. Tabel Mutasi Stok (Ledger / Audit Trail)
 11. **`stok_mutasi`**: Buku besar mutasi inventaris yang mencatat riwayat pergerakan stok per barang secara otomatis saat terjadi barang masuk, peminjaman, atau pengembalian.
     * Rumus integritas saldo: `stok_akhir = stok_awal + jumlah_masuk - jumlah_keluar`
+   
+---
+
+## 7. Evaluasi & Formulir Wawancara (UAT)
+
+Untuk memvalidasi kelayakan sistem dan memastikan seluruh fungsi berjalan sesuai kebutuhan operasional, dilakukan pengujian penerimaan pengguna (*User Acceptance Testing* / UAT) serta penyebaran kuesioner kepuasan pengguna (*User Satisfaction Questionnaire*).
+
+### A. Tujuan Evaluasi
+* **Validasi Fungsionalitas:** Menilai apakah modul inventori (master data, barang masuk/keluar, peminjaman, serta ledger mutasi) bekerja tanpa kendala teknis sesuai skenario alur kerja nyata.
+* **Pengukuran Kebergunaan (*Usability*):** Mengetahui tingkat kemudahan antarmuka (UI/UX) aplikasi bagi pengguna dengan berbagai tingkat literasi digital.
+* **Umpan Balik Kualitatif:** Mengumpulkan kritik, saran, dan kendala operasional langsung dari calon pengguna akhir guna perbaikan berkelanjutan.
+
+### B. Indikator Penilaian
+Formulir evaluasi menggunakan pengukuran berbasis Skala Likert (1–5) dengan beberapa indikator utama:
+1. **Kemudahan Penggunaan (*Ease of Use*):** Sejauh mana alur navigasi, menu input, dan tata letak sistem dapat dipahami secara intuitif tanpa memerlukan pelatihan rumit.
+2. **Kecepatan & Responsivitas Sistem (*Performance*):** Waktu respon sistem saat memuat data, melakukan pencarian katalog, maupun menyimpan transaksi mutasi.
+3. **Akurasi Data (*Data Reliability*):** Ketepatan sistem dalam menghitung sisa stok fisik, perubahan saldo mutasi, dan pencocokan nota transaksi.
+4. **Kesesuaian Kebutuhan (*Functionality Fit*):** Sejauh mana fitur-fitur SIVIN mampu menggantikan atau menyederhanakan proses pencatatan inventaris manual.
+5. **Kualitas Antarmuka (*Aesthetics & Layout*):** Kerapian visual dashboard AdminLTE, kejelasan tipografi, dan kekompakan penyajian informasi.
+
+### C. Alur Pengisian Formulir
+* Penguji/responden menjalankan skenario pengujian mandiri (*test case*) berdasarkan modul yang disediakan.
+* Responden mengakses formulir evaluasi digital melalui tautan GitHub Pages yang tersedia.
+* Data hasil tanggapan dianalisis untuk menghasilkan persentase kepuasan pengguna dan dimasukkan ke dalam dokumen `laporan rpl_kel3.pdf` sebagai bukti penerimaan sistem.
